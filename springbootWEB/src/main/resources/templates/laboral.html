@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asesoría laboral | Asesores del Sur</title>
+  <link rel="icon" th:href="@{/img/favicon.jpeg}" type="image/jpeg">
+  <meta name="description" content="Contratos, nóminas, seguros sociales, bajas y finiquitos para autónomos y empresas en Sevilla.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+  <header class="banner">
+    <img th:src="@{/img/banner.jpeg}" alt="Asesores del Sur. Asesoría fiscal, contable y laboral. Soluciones integrales para pymes y autónomos.">
+  </header>
+
+  <nav class="menu" aria-label="Menú principal">
+    <ul>
+      <li><a th:href="@{/index}">Inicio</a></li>
+      <li><a th:href="@{/fiscal}">Fiscal</a></li>
+      <li><a th:href="@{/contable}">Contable</a></li>
+      <li><a th.href="@{/laboral}" aria-current="page">Laboral</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="intro">
+      <h1>Contratar, pagar y cumplir la ley, sin complicaciones</h1>
+      <p class="lead">Nos encargamos de toda la gestión laboral de tu empresa. Tú te centras en tu equipo; nosotros, en el papeleo y en que todo esté en regla.</p>
+      <p>Ya tengas un solo empleado o una plantilla completa, te ofrecemos un servicio cercano, ágil y siempre actualizado con la normativa laboral y de Seguridad Social, para evitar errores, sanciones y quebraderos de cabeza.</p>
+    </section>
+
+    <section class="servicios" aria-labelledby="titulo-laboral">
+      <h2 id="titulo-laboral">Servicios laborales</h2>
+      <ul class="lista-check">
+        <li>Contratos de trabajo y altas y bajas en la Seguridad Social</li>
+        <li>Nóminas y seguros sociales</li>
+        <li>Gestión de bajas, permisos y finiquitos</li>
+        <li>Asesoramiento en convenios colectivos y relaciones laborales</li>
+        <li>Representación ante la Inspección de Trabajo</li>
+      </ul>
+    </section>
+
+    <section class="cta">
+      <h2>Consúltanos sin compromiso</h2>
+      <p>Simplifica la gestión de tu personal.</p>
+      <a class="boton" href="mailto:contacto@asesoresdelsur.es">Hacer una consulta</a>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="pie-interior">
+      <div class="pie-logo">
+        <img th:src="@{/img/favicon.jpeg}" alt="Asesores del Sur">
+      </div>
+      <dl>
+        <div>
+          <dt>Dirección</dt>
+          <dd>Av. de la Constitución 24,<br>41001 Sevilla</dd>
+        </div>
+        <div>
+          <dt>Teléfono</dt>
+          <dd><a href="tel:+34954128940">+34 954 128 940</a></dd>
+        </div>
+        <div>
+          <dt>Correo electrónico</dt>
+          <dd><a href="mailto:contacto@asesoresdelsur.es">contacto@asesoresdelsur.es</a></dd>
+        </div>
+        <div>
+          <dt>Horario</dt>
+          <dd>Lunes a viernes,<br>9:00 a 18:00</dd>
+        </div>
+      </dl>
+    </div>
+  </footer>
+
+</body>
+</html>

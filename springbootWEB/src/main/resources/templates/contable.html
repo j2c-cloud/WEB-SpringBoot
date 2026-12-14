@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asesoría contable | Asesores del Sur</title>
+  <link rel="icon" th:href="@{/img/favicon.jpeg}" type="image/jpeg">
+  <meta name="description" content="Contabilidad mensual y anual, libros contables, cuentas anuales e informes de gestión en Sevilla.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+  <header class="banner">
+    <img th:src="@{/img/banner.jpeg}" alt="Asesores del Sur. Asesoría fiscal, contable y laboral. Soluciones integrales para pymes y autónomos.">
+  </header>
+
+  <nav class="menu" aria-label="Menú principal">
+    <ul>
+      <li><a th:href="@{/index}">Inicio</a></li>
+      <li><a th:href="@{/fiscal}">Fiscal</a></li>
+      <li><a th:href="@{/contable}" aria-current="page">Contable</a></li>
+      <li><a th:href="@{/laboral}">Laboral</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="intro">
+      <h1>Tus cuentas claras, siempre al día</h1>
+      <p class="lead">Llevamos la contabilidad de tu empresa con rigor y claridad, para que siempre sepas cómo va tu negocio y puedas decidir con datos fiables.</p>
+      <p>Nos encargamos de todo el proceso contable, desde el registro de facturas hasta el cierre del ejercicio, cumpliendo cada plazo y cada obligación legal. Trabajamos con herramientas digitales que te permiten consultar tu información en cualquier momento, con un trato cercano y un equipo siempre a tu disposición.</p>
+    </section>
+
+    <section class="servicios" aria-labelledby="titulo-contable">
+      <h2 id="titulo-contable">Servicios contables</h2>
+      <ul class="lista-check">
+        <li>Contabilidad mensual y anual</li>
+        <li>Libros contables y registro de facturas</li>
+        <li>Cuentas anuales y depósito en el Registro Mercantil</li>
+        <li>Informes de gestión y análisis de resultados</li>
+        <li>Conciliaciones bancarias y control de tesorería</li>
+      </ul>
+    </section>
+
+    <section class="cta">
+      <h2>Solicita tu presupuesto sin compromiso</h2>
+      <p>Deja tus números en buenas manos.</p>
+      <a class="boton" href="mailto:contacto@asesoresdelsur.es">Pedir presupuesto</a>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="pie-interior">
+      <div class="pie-logo">
+        <img th:src="@{/img/favicon.jpeg}" alt="Asesores del Sur">
+      </div>
+      <dl>
+        <div>
+          <dt>Dirección</dt>
+          <dd>Av. de la Constitución 24,<br>41001 Sevilla</dd>
+        </div>
+        <div>
+          <dt>Teléfono</dt>
+          <dd><a href="tel:+34954128940">+34 954 128 940</a></dd>
+        </div>
+        <div>
+          <dt>Correo electrónico</dt>
+          <dd><a href="mailto:contacto@asesoresdelsur.es">contacto@asesoresdelsur.es</a></dd>
+        </div>
+        <div>
+          <dt>Horario</dt>
+          <dd>Lunes a viernes,<br>9:00 a 18:00</dd>
+        </div>
+      </dl>
+    </div>
+  </footer>
+
+</body>
+</html>

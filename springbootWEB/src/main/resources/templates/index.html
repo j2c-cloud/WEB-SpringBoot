@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Asesores del Sur | Asesoría fiscal, contable y laboral en Sevilla</title>
+  <link rel="icon" th:href="@{/img/favicon.jpeg}" type="image/jpeg">
+  <meta name="description" content="Asesoría fiscal, contable y laboral para pymes, autónomos y particulares en Sevilla.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+  <!-- Cambia el nombre del archivo por el de tu imagen de cabecera -->
+  <header class="banner">
+    <img th:src="@{/img/banner.jpeg}" alt="Asesores del Sur. Asesoría fiscal, contable y laboral. Soluciones integrales para pymes y autónomos.">
+  </header>
+
+  <nav class="menu" aria-label="Menú principal">
+    <ul>
+      <li><a th:href="@{/index}" aria-current="page">Inicio</a></li>
+      <li><a th:href="@{/fiscal}">Fiscal</a></li>
+      <li><a th:href="@{/contable}">Contable</a></li>
+      <li><a th:href="@{/laboral}">Laboral</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section class="intro">
+      <h1>Tú te dedicas a tu negocio. Nosotros nos ocupamos del resto.</h1>
+      <p class="lead">Somos una asesoría integral con servicios fiscales, contables y laborales en un mismo lugar y con un equipo que conoce tu caso de principio a fin.</p>
+      <p>Trabajamos con autónomos, pymes y particulares, siempre con un trato cercano, un lenguaje claro y un compromiso firme con los plazos y la normativa. Una buena gestión no solo evita problemas: también ayuda a que tu empresa crezca con seguridad.</p>
+      <a class="boton" href="mailto:contacto@asesoresdelsur.es">Cuéntanos tu caso</a>
+    </section>
+
+    <section class="servicios" aria-labelledby="titulo-servicios">
+      <h2 id="titulo-servicios">Qué hacemos por ti</h2>
+      <div class="servicios-lista">
+        <article class="servicio">
+          <h3>Asesoría fiscal</h3>
+          <p>Impuestos, declaraciones y planificación para pagar lo justo y cumplir en plazo.</p>
+          <a href="fiscal.html">Ver servicios fiscales</a>
+        </article>
+        <article class="servicio">
+          <h3>Asesoría contable</h3>
+          <p>Contabilidad al día, cuentas claras y la información que necesitas para decidir.</p>
+          <a href="contable.html">Ver servicios contables</a>
+        </article>
+        <article class="servicio">
+          <h3>Asesoría laboral</h3>
+          <p>Contratos, nóminas y seguros sociales sin que tengas que preocuparte.</p>
+          <a href="laboral.html">Ver servicios laborales</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="pie-interior">
+      <div class="pie-logo">
+        <!-- Cambia el nombre del archivo por el de tu logo -->
+        <img th:src="@{/img/favicon.jpeg}" alt="Asesores del Sur">
+      </div>
+      <dl>
+        <div>
+          <dt>Dirección</dt>
+          <dd>Av. de la Constitución 24,<br>41001 Sevilla</dd>
+        </div>
+        <div>
+          <dt>Teléfono</dt>
+          <dd><a href="tel:+34954128940">+34 954 128 940</a></dd>
+        </div>
+        <div>
+          <dt>Correo electrónico</dt>
+          <dd><a href="mailto:contacto@asesoresdelsur.es">contacto@asesoresdelsur.es</a></dd>
+        </div>
+        <div>
+          <dt>Horario</dt>
+          <dd>Lunes a viernes,<br>9:00 a 18:00</dd>
+        </div>
+      </dl>
+    </div>
+  </footer>
+
+</body>
+</html>
